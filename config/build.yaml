@@ -1,6 +1,8 @@
 ---
 include:
-  - board: xiao_ble
+  - board: xiao_ble//zmk
     shield: zonkey_L
-  - board: xiao_ble
+  - board: xiao_ble//zmk
     shield: zonkey_R
+  - board: xiao_ble//zmk
+    shield: settings_reset
